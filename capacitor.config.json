@@ -1,0 +1,14 @@
+{
+  "appId": "com.movieverse.app",
+  "appName": "MovieVerse",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "plugins": {
+    "FirebaseAuthentication": {
+      "skipNativeAuth": false,
+      "providers": ["google.com"]
+    }
+  }
+}

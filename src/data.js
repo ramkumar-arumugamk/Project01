@@ -1,0 +1,60 @@
+export const GENRES = [
+  { name: 'Action', id: 28 },
+  { name: 'Adventure', id: 12 },
+  { name: 'Animation', id: 16 },
+  { name: 'Comedy', id: 35 },
+  { name: 'Crime', id: 80 },
+  { name: 'Drama', id: 18 },
+  { name: 'Fantasy', id: 14 },
+  { name: 'Historical', id: 36 },
+  { name: 'Horror', id: 27 },
+  { name: 'Mystery', id: 9648 },
+  { name: 'Romance', id: 10749 },
+  { name: 'Sci-Fi', id: 878 },
+  { name: 'Sports', id: 0 },
+  { name: 'Thriller', id: 53 },
+  { name: 'War', id: 10752 },
+  { name: 'Documentary', id: 99 },
+  { name: 'Family', id: 10751 },
+];
+
+export const LANGUAGES = [
+  { name: 'English', code: 'en' },
+  { name: 'Tamil', code: 'ta' },
+  { name: 'Telugu', code: 'te' },
+  { name: 'Hindi', code: 'hi' },
+  { name: 'Malayalam', code: 'ml' },
+  { name: 'Kannada', code: 'kn' },
+  { name: 'Korean', code: 'ko' },
+  { name: 'Japanese', code: 'ja' },
+  { name: 'Chinese', code: 'zh' },
+  { name: 'Spanish', code: 'es' },
+  { name: 'French', code: 'fr' },
+  { name: 'German', code: 'de' },
+  { name: 'Italian', code: 'it' },
+];
+
+export const PROVIDERS = [
+  { name: 'Netflix', id: 8 },
+  { name: 'Amazon Prime Video', id: 9 },
+  { name: 'Disney+ Hotstar', id: 122 },
+  { name: 'JioCinema', id: 220 },
+  { name: 'SonyLIV', id: 237 },
+  { name: 'Zee5', id: 232 },
+  { name: 'Apple TV+', id: 350 },
+  { name: 'MX Player', id: 309 },
+  { name: 'YouTube Movies', id: 192 },
+];
+
+export const COUNTRIES = [
+  { name: 'United States', code: 'US' },
+  { name: 'India', code: 'IN' },
+  { name: 'United Kingdom', code: 'GB' },
+  { name: 'Canada', code: 'CA' },
+  { name: 'South Korea', code: 'KR' },
+  { name: 'Japan', code: 'JP' },
+  { name: 'France', code: 'FR' },
+  { name: 'Germany', code: 'DE' },
+  { name: 'Spain', code: 'ES' },
+  { name: 'Australia', code: 'AU' },
+];
